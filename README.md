@@ -7,6 +7,7 @@ that runs around it. Most recently: the backend and texture pipeline of a
 
 FOCUS   Digital design, RISC-V, Python backends
 BASE    Python, Verilog, C, Java
+SITE    abdulsametdeveli.github.io
 ```
 
 ---
@@ -35,4 +36,4 @@ BASE    Python, Verilog, C, Java
 
 ---
 
-Open an issue on any repository →
+Open an issue on any repository, or find me at [abdulsametdeveli.github.io](https://abdulsametdeveli.github.io) →
